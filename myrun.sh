@@ -1,8 +1,8 @@
 #!/bin/bash
-
+FILE_NAME="Axle_shaft"
 ./exe/depth_generator \
-    --input /home/kumada/data/stls/dragon_2.5.stl \
-    --output /home/kumada/data/depth_generator/dragon_2.5 \
+    --input /home/kumada/data/stls/${FILE_NAME}.stl \
+    --output /home/kumada/data/depth_generator/${FILE_NAME} \
     --mode free \
     --phase depth \
     --scale on \
